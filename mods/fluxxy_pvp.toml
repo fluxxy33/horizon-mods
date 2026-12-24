@@ -34,7 +34,7 @@ tags = ["pvp", "hud", "fire", "hunger", "saturation", "elytra", "armor", "counte
 [[versions]]
 version = "1.0.5"
 published = "2026-12-23"
-game = "26.3"
+game = "26.4.1"
 file = "fluxxy_pvp-1.0.5.hmod"
 sha256 = "3dcc8dbe6887e54f6641d432719bea21016529f0d9ec49fd2909087e562becaf"
 signature = """
