@@ -32,6 +32,19 @@ categories = ["decoration", "utility"]
 tags = ["pvp", "kill", "animation", "death", "emote"]
 
 [[versions]]
+version = "1.1.4"
+published = "2026-12-27"
+game = "26.4.1"
+file = "papillon_kill-1.1.4.hmod"
+sha256 = "7ac9c23d72138c6a10451d3c5aee474db6aea47006127706e3c839407b64edf2"
+signature = """
+untrusted comment: signature from minisign secret key
+RUQnIFtA7/srInTcuMMwBrqwBnJ/ZK6HOrRJSwNk/HxrmIsI+65Wlcto1GaY9wmqp6d8QV4Qaqvtk30qfsN4bs0+TpuCwlZWEQ4=
+trusted comment: timestamp:1798412883	file:papillon_kill-1.1.4.hmod	hashed
+7dZcyAx3k8Cqv7J9tYtJF8cDb9vF+sdglXKSm1u91zaOOB5igA+yXj3gN2mRtl8fC5F9YzTz4wgPUHUtJ9eUBQ=="""
+changelog = "Rebuilt for Horizon's 2026-12-27 (050b30414bdb49c022cc73e0bcdee6af25f6ea6a). No other change."
+
+[[versions]]
 version = "1.1.2"
 published = "2026-12-27"
 game = "26.4.1"
