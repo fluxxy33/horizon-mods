@@ -32,6 +32,19 @@ categories = ["utility"]
 tags = ["pvp", "hud", "fire", "hunger", "saturation", "elytra", "armor", "counter"]
 
 [[versions]]
+version = "1.0.8"
+published = "2026-12-27"
+game = "26.4.1"
+file = "fluxxy_pvp-1.0.8.hmod"
+sha256 = "85c91caf9fd92834f68b9202309022c820a4ac287a2f7551208a14e6fbe9a961"
+signature = """
+untrusted comment: signature from minisign secret key
+RUQnIFtA7/srIlJCA0Vu/ZGkTEH+beNEqTgYlgrhWyQKZtTdcWPvP6pxWkSYJf4wRFsQcWT6psxqhM4RBvcWFixuvn91pMcK/AU=
+trusted comment: timestamp:1798411164	file:fluxxy_pvp-1.0.8.hmod	hashed
+zLD0T5sNGvW8Q9U3SwlFQqRwFsppCvzx+GNmmPT7XwVoiccsZY162oZtKJSPrAX9563PBvzMTMNfJXOiRYn7BA=="""
+changelog = "Rebuilt for Horizon's 2026-12-27 (050b30414bdb49c022cc73e0bcdee6af25f6ea6a). No other change."
+
+[[versions]]
 version = "1.0.7"
 published = "2026-12-25"
 game = "26.4.1"
