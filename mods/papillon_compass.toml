@@ -33,6 +33,19 @@ categories = ["adventure", "utility"]
 tags = ["compass", "biome", "structure", "exploration", "locate"]
 
 [[versions]]
+version = "1.0.1"
+published = "2026-12-27"
+game = "26.4.1"
+file = "papillon_compass-1.0.1.hmod"
+sha256 = "917c74d22975db9dcb2d6b06c2d55c7b3271ec1d0f02ce3b47d06132402bdd7d"
+signature = """
+untrusted comment: signature from minisign secret key
+RUQnIFtA7/srImJpgWiLveD0u09hggneY8PRTPv6nlVaqV1p8wnlS3o0aJMVN1z9fkVlZIrAXXQnVTjfRiUEhJ9HY+PmZXRp/Q8=
+trusted comment: timestamp:1798411682	file:papillon_compass-1.0.1.hmod	hashed
+RLon3ThfdD1nezV/ZNcuQP3qaPsfV/JJ0tZwz9WKVoZ2B/txjXumO3XdO9PV6Hs7OTkUpqc2BhhCiwPKkvtIDg=="""
+changelog = "Rebuilt for Horizon's 2026-12-27 (050b30414bdb49c022cc73e0bcdee6af25f6ea6a). No other change."
+
+[[versions]]
 version = "1.0.0"
 published = "2026-12-25"
 game = "26.4.1"
@@ -44,4 +57,3 @@ RUQnIFtA7/srIoOKnLavaHhXjyYNTGVohXGNM/SdEgVKRMDtTP0QLa60qDIG7Egpi8PyqYOL8tHL8b7T
 trusted comment: timestamp:1798239312	file:papillon_compass-1.0.0.hmod	hashed
 +URbQQeiH/vcWfrQc32zEHvR6eQ0tq/nWKrVNS1NdfyhquqekM2pA8gwuYyngJAZS2vUw58Hwi9HqnFc/8vhAA=="""
 changelog = "First release, for Horizon's 2026-12-25 (0342a42bd8279d6d5ba4b06ef6f3271b797f5667)."
-
