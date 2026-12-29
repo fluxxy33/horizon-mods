@@ -38,6 +38,19 @@ key = "RWQnIFtA7/srIncsnAajOFynZXh4zjq4YeCe/WPETz7FaDl6TzCVvf55"
 categories = ["adventure", "transportation"]
 tags = ["plane", "aircraft", "biplane", "airship", "flight", "vehicle"]
 [[versions]]
+version = "1.1.5"
+published = "2026-12-29"
+game = "26.4.1"
+file = "papillon_aircraft-1.1.5.hmod"
+sha256 = "67af98aea14e66c47a60f70f275e74327521aae27bc729abbe585b055791ef0d"
+signature = """
+untrusted comment: signature from minisign secret key
+RUQnIFtA7/srIpRt3uNB/E65n/fGGAQgWlVWVDNutmA5FngekuVM5OnQ4GF+WGx6G0Q07OkgV7VAQr57wbEFyyUjyEWVULESqQY=
+trusted comment: timestamp:1798578830	file:papillon_aircraft-1.1.5.hmod	hashed
+EY/UgvTllpGIbdQ9pG4y4IFe2IK4Yhs7Rk5wuiYvvYU8/RJwjAnRidmBEAU4N3uCia1HM/Z+a9249kko7cvCAw=="""
+changelog = "Rebuilt for Horizon's 2026-12-29 (fbf1ec3bd1fa6b7749fb4e9c66f58f94a2e6c5b6). No other change."
+
+[[versions]]
 version = "1.1.1"
 published = "2026-12-27"
 game = "26.4.1"
