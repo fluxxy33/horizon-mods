@@ -31,6 +31,19 @@ categories = ["equipment", "game-mechanics"]
 tags = ["combat", "melee", "combo", "sword", "animation"]
 
 [[versions]]
+version = "1.1.6"
+published = "2026-12-30"
+game = "26.4.1"
+file = "papillon_combat-1.1.6.hmod"
+sha256 = "bc9665183ed016450a22e5e924397fb8bf267877f58e7880b72c2b8cfdbecc92"
+signature = """
+untrusted comment: signature from minisign secret key
+RUQnIFtA7/srIg7zII3PjNVrFMCkVvTkQJVZn/X0i+tc+UNlWXeNuOv8eeZrNpmuRYJ1ox/+n3zdxquq3zCtssn9UAhYxFusUQs=
+trusted comment: timestamp:1798661014	file:papillon_combat-1.1.6.hmod	hashed
+0o1qdJJ1mc+zTgKpeAVUwc9aKSPcw/L76i7zeJinLf/cqYOf3K7WOjx/Dm5NYLNeMb+M5KrEPS933eonfHSHBw=="""
+changelog = "Rebuilt for Horizon's 2026-12-30 (66610a21ef0f07dd79a9c333f58d96a10c3b4186). No other change."
+
+[[versions]]
 version = "1.1.5"
 published = "2026-12-30"
 game = "26.4.1"
