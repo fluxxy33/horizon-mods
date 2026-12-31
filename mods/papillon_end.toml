@@ -39,6 +39,19 @@ tags = ["end", "bosses", "dungeons", "biomes", "structures", "dimension", "drago
 screenshots = ["screenshots/papillon_end/dungeons.jpg", "screenshots/papillon_end/giant_town.jpg", "screenshots/papillon_end/dawn.jpg"]
 
 [[versions]]
+version = "1.0.8"
+published = "2026-12-31"
+game = "26.4.1"
+file = "papillon_end-1.0.8.hmod"
+sha256 = "3ed9e87661b7470ee3a3a1f71a5354cd42eef6c3f82f9e96b4f28e3451ded0d7"
+signature = """
+untrusted comment: signature from minisign secret key
+RUQnIFtA7/srIn+qbplgV0slfLxI1b1FhBTTyY2nUXZRcPps/sjPHAHwq1k9nW0OFQeSYDK8lWWm69xH/hMf/XwiF2Rx474NQQw=
+trusted comment: timestamp:1798748963	file:papillon_end-1.0.8.hmod	hashed
+1pV2Gu3/x1DLxZ6yCsuajqH/EebHaUX2lwgGaRLYUYOCxaw/KHSDls0saTCY065V1ETsJHzIDhdkWZ0/YR1DAg=="""
+changelog = "Rebuilt for Horizon's 2026-12-31 (b7fad5b4222906033b3a3621924169e9256b1eee). No other change."
+
+[[versions]]
 version = "1.0.6"
 published = "2026-12-30"
 game = "26.4.1"
